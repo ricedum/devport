@@ -11,7 +11,9 @@ TCP 60588 | CONFLICT FOUND
 
 ## Run it
 
-Extract `devport-v0.1.0-windows.zip` from GitHub Releases, open PowerShell in the extracted folder, and run:
+**[Download devport for Windows (.zip)](https://github.com/ricedum/devport/releases/latest/download/devport-v0.1.0-windows.zip)**
+
+Extract `devport-v0.1.0-windows.zip`, open PowerShell in the extracted folder, and run:
 
 ```powershell
 .\devport.exe 3000
